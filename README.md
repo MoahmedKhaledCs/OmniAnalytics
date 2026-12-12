@@ -2,7 +2,7 @@
 
 End-to-end analytics project on the Egyptian used-car market: **Python cleaning → SQL Server star schema → Power BI dashboards**.
 # View it 
- https://drive.google.com/drive/folders/1q_x4ehOMblpj8tfaW9OrkRq60aM8aQQr?usp=drive_link
+https://drive.google.com/drive/folders/1q_x4ehOMblpj8tfaW9OrkRq60aM8aQQr?usp=sharing
 
 ---
 ## Team Members
