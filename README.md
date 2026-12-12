@@ -1,6 +1,8 @@
 # Egyptian Used Cars: Market Intelligence
 
 End-to-end analytics project on the Egyptian used-car market: **Python cleaning → SQL Server star schema → Power BI dashboards**.
+# View it 
+ https://drive.google.com/drive/folders/1q_x4ehOMblpj8tfaW9OrkRq60aM8aQQr?usp=drive_link
 
 ---
 ## Team Members
@@ -72,8 +74,8 @@ Raw CSV  →  Python (cleaning)  →  Clean CSV  →  SQL Server (staging + star
 | 2 | Data cleaning (Python) | ✅ Done |
 | 3 | Load clean data into SQL Server (staging table) | ✅ Done |
 | 4 | Normalization: dimension tables (fuel type, trim, color, body shape, transmission, condition) | ✅ Done |
-| 5 | Normalization: remaining dimensions (brand/model, engine, year, drivetrain) and the fact table | ⬜ In progress |
-| 6 | Power BI model, relationships and shared DAX measures | ⬜ In progress |
-| 7 | Dashboard pages (6 pages, one owner per page) | ⬜ In progress |
-| 8 | Figma design and final presentation | ⬜ In progress |
-| 9 | Final review, merge of pages, delivery | ⬜ To do |
+| 5 | Normalization: remaining dimensions (brand/model, engine, year, drivetrain) and the fact table | ✅ Done |
+| 6 | Power BI model, relationships and shared DAX measures |✅ Dones |
+| 7 | Dashboard pages (6 pages, one owner per page) |✅ Done |
+| 8 | Figma design and final presentation | ✅ Dones |
+| 9 | Final review, merge of pages, delivery | ✅ Done |
